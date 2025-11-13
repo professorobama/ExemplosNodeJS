@@ -1,0 +1,6 @@
+console.log("----Dados Cadastrais----")
+console.log("Nome: Jailson Costa dos Santos")
+console.log("Aula de Node Com Banco de Dados")
+console.log("Email: jailson.santos@grupoflamingo.com")
+console.log("Github: www.github.com/professorobama")
+console.log("Linkedin: www.linkedin.com/jailsoncostadossantos")
